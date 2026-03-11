@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary SEO -->
+
+  <title>Raj Koshta | Full Stack Developer | Web Developer</title>
+
+  <meta name="title" content="Raj Koshta | Full Stack Developer">
+  <meta name="description"
+    content="Raj Koshta is a Full Stack Developer from India specializing in PHP, JavaScript, MySQL, Bootstrap, and modern web technologies. Explore projects, skills, and experience.">
+  <meta name="keywords"
+    content="Raj Koshta, Full Stack Developer, Web Developer, PHP Developer, JavaScript Developer, Frontend Developer, Backend Developer, Software Developer Portfolio, India Developer">
+  <meta name="author" content="Raj Koshta">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://raj-koshta.github.io/portfolio/">
+
+  <!-- Open Graph / Facebook -->
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://raj-koshta.github.io/portfolio/">
+  <meta property="og:title" content="Raj Koshta | Full Stack Developer">
+  <meta property="og:description"
+    content="Portfolio of Raj Koshta — Full Stack Developer building modern web applications using PHP, JavaScript, MySQL, and Bootstrap.">
+  <meta property="og:image" content="assets/img/og_image.png">
+  <meta property="og:site_name" content="Raj Koshta Portfolio">
+
+  <!-- Twitter -->
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://raj-koshta.github.io/portfolio/">
+  <meta name="twitter:title" content="Raj Koshta | Full Stack Developer">
+  <meta name="twitter:description"
+    content="Full Stack Developer portfolio showcasing projects, skills, and experience in web development.">
+  <meta name="twitter:image" content="assets/img/og_image.png">
+
+  <!-- Favicon -->
+
+  <link rel="shortcut icon" href="assets/img/profile.ico" type="image/x-icon">
+
+  <!-- Fonts -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+
+<body>
+
+  <!-- CANVAS -->
+  <canvas id="bgc"></canvas>
+
+  <!-- CURSOR -->
+  <div id="cur"></div>
+  <div id="cring"></div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-inner">
+      <img id="lightbox-img" src="" alt="Certificate">
+    </div>
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  </div>
+
+  <!-- BACK TO TOP -->
+  <button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <!-- ===================== NAV ===================== -->
+  <nav id="main-nav">
+    <div class="nav-brand" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;">RJ_DEV</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <!-- <a href="#certifications">Certs</a> -->
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <div class="nav-badge">
+        <div class="badge-dot"></div>
+        <span class="badge-label">OPEN TO WORK</span>
+      </div>
+      <button id="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme" title="Toggle dark/light mode">
+        <span class="theme-icon-dark">☀️</span>
+        <span class="theme-icon-light">🌙</span>
+      </button>
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about" onclick="closeMenu()"><span class="mnum">00 /</span> About</a>
+    <a href="#skills" onclick="closeMenu()"><span class="mnum">01 /</span> Skills</a>
+    <a href="#projects" onclick="closeMenu()"><span class="mnum">02 /</span> Projects</a>
+    <a href="#experience" onclick="closeMenu()"><span class="mnum">03 /</span> Experience</a>
+    <a href="#education" onclick="closeMenu()"><span class="mnum">04 /</span> Education</a>
+    <!-- <a href="#certifications" onclick="closeMenu()"><span class="mnum">05 /</span> Certifications</a> -->
+    <a href="#contact" onclick="closeMenu()"><span class="mnum">05 /</span> Contact</a>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-eyebrow">AVAILABLE FOR HIRE</div>
+      <h1 class="hero-h1">
+        <span class="line1">RAJ</span>
+        <span class="line2">KOSHTA</span>
+      </h1>
+      <div class="hero-role">
+        <span id="typed-role"></span>
+        <span class="blink-cur"></span>
+        <!-- <span class="role-sep">·</span>
+        <span style="color:var(--text3)">PHP CodeIgniter</span>
+        <span class="role-sep">·</span>
+        <span style="color:var(--text3)">Java EE</span> -->
+      </div>
+      <p class="hero-desc">Building fast, accessible web experiences where clean code meets compelling design.
+        Frontend-first, full-stack capable — from pixel-perfect UIs to robust backends.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-fill">VIEW PROJECTS</a>
+        <a href="#contact" class="btn btn-ghost">GET IN TOUCH</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num" id="c1">0+</div>
+          <div class="stat-lbl">YEARS OF WORK</div>
+        </div>
+        <div>
+          <div class="stat-num" id="c2">0+</div>
+          <div class="stat-lbl">LIVE PROJECTS</div>
+        </div>
+        <div>
+          <div class="stat-num" id="c3">0+</div>
+          <div class="stat-lbl">SELF PROJECTS</div>
+        </div>
+        <div>
+          <div class="stat-num" id="c4">0+</div>
+          <div class="stat-lbl">TECHNOLOGIES</div>
+        </div>
+        <div>
+          <div class="stat-num" id="c5">0+</div>
+          <div class="stat-lbl">CERTIFICATIONS</div>
+        </div>
+        <div>
+          <div class="stat-num" id="c6">0+</div>
+          <div class="stat-lbl">YEAR OF STUDYING</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about">
+    <div class="wrap sec-pad">
+      <div class="sec-head rv"><span class="sec-num">00 //</span>
+        <h2 class="sec-title">ABOUT ME</h2>
+        <div class="sec-rule"></div>
+      </div>
+      <div class="about-grid">
+
+        <!-- LEFT: Flip Card -->
+        <div class="flip-card-wrap rv">
+          <div class="flip-card" id="aboutFlipCard" onclick="this.classList.toggle('flipped')" tabindex="0"
+            role="button" aria-label="Flip card to see developer quote">
+            <!-- Front -->
+            <div class="flip-front">
+              <div class="flip-avatar-ring">
+                <div class="flip-avatar-inner">RK</div>
+              </div>
+              <div class="flip-name">Raj Koshta</div>
+              <div class="flip-role-tag">Full Stack DEVELOPER</div>
+              <div class="flip-hint">HOVER TO FLIP</div>
+            </div>
+            <!-- Back -->
+            <div class="flip-back">
+              <div class="flip-quote-icon">"</div>
+              <p class="flip-quote-text">Clean code is not written by following a set of rules. You know you are working
+                on clean code when each routine you read turns out to be pretty much what you expected.</p>
+              <div class="flip-quote-author">— RAJ KOSHTA · WEB DEVELOPER</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: About Content -->
+        <div class="about-content">
+          <h3 class="about-tagline rv d1">
+            I build <span>digital experiences</span><br>that users love
+          </h3>
+          <div class="about-text rv d2">
+            <p>Hey! I'm Raj — a Full Stack Developer based in Jabalpur, MP, with 2+ years of experience building
+              scalable
+              web applications across startup and enterprise environments. I bridge the gap between design and
+              engineering, turning complex requirements into clean, performant code.</p>
+            <p>My stack lives at the intersection of React.js and PHP CodeIgniter on the frontend, backed by Java EE and
+              MySQL at the data layer. I'm obsessive about micro-interactions, pixel-perfect UIs, and sub-100ms load
+              times — because the details are what separates good from great.</p>
+            <p>When I'm not shipping features, I'm exploring new frameworks, contributing to open source, or mentoring
+              junior devs. I believe great software is a craft, not a transaction.</p>
+          </div>
+
+          <div class="about-pillars rv d3">
+            <div class="pillar-card">
+              <div class="pillar-icon">⚡</div>
+              <div class="pillar-label">PERFORMANCE</div>
+              <div class="pillar-desc">Speed is a feature. I obsess over Core Web Vitals and render optimization.</div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">🎨</div>
+              <div class="pillar-label">DESIGN EYE</div>
+              <div class="pillar-desc">Pixel-perfect UI implementation from Figma to production-ready code.</div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">🔧</div>
+              <div class="pillar-label">FULL STACK</div>
+              <div class="pillar-desc">Frontend-first, but capable end-to-end — APIs, DBs, and Testing included.</div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">🤝</div>
+              <div class="pillar-label">COLLABORATION</div>
+              <div class="pillar-desc">Team player, async-friendly, and a clear communicator across time zones.</div>
+            </div>
+          </div>
+
+          <div class="about-meta rv d4">
+            <div class="meta-item"><span>📍</span><span>Jabalpur, Madhya Pradesh</span></div>
+            <div class="meta-item"><span>💼</span><span>Open to Full-time &amp; Freelance</span></div>
+            <div class="meta-item"><span>🎓</span><span>Master Of Computer Application</span></div>
+            <div class="meta-item"><span>🌐</span><span>Available Remote / Hybrid / On-Site</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills">
+    <div class="wrap sec-pad">
+      <div class="sec-head rv"><span class="sec-num">01 //</span>
+        <h2 class="sec-title">TECH STACK</h2>
+        <div class="sec-rule"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-cat rv">
+          <div class="cat-head">
+            <div class="cat-icon">⚡</div>
+            <div class="cat-name">FRONTEND</div>
+          </div>
+          <div class="tag-wrap">
+            <span class="tag primary">HTML5</span><span class="tag primary">CSS3</span><span
+              class="tag primary">JavaScript</span> <span class="tag primary">React.js</span>
+            <span class="tag primary">Tailwind CSS</span> <span class="tag primary">Bootstrap</span>
+            <span class="tag primary">jQuery</span>
+            <span class="tag">SASS/SCSS</span>
+            <span class="tag">Redux</span>
+            <!-- <span class="tag">TypeScript</span> <span class="tag">Vue.js</span><span class="tag">Next.js</span> -->
+          </div>
+        </div>
+        <div class="skill-cat rv d1">
+          <div class="cat-head">
+            <div class="cat-icon">🔧</div>
+            <div class="cat-name">BACKEND</div>
+          </div>
+          <div class="tag-wrap">
+            <span class="tag primary">PHP</span><span class="tag primary">CodeIgniter</span><span
+              class="tag primary">Java</span>
+            <span class="tag primary">Java EE</span>
+            <!-- <span class="tag">Spring Boot</span> -->
+            <span class="tag primary">JSP/Servlets</span>
+            <span class="tag primary">MVC Pattern</span>
+            <span class="tag">REST APIs</span>
+            <!-- <span class="tag">Node.js</span> -->
+          </div>
+        </div>
+        <div class="skill-cat rv d2">
+          <div class="cat-head">
+            <div class="cat-icon">🗄️</div>
+            <div class="cat-name">DATABASE</div>
+          </div>
+          <div class="tag-wrap">
+            <span class="tag primary">MySQL</span>
+            <span class="tag primary">Oracle DB</span>
+            <span class="tag">SQL Lite</span>
+            <!-- <span class="tag ">PostgreSQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Redis</span> -->
+          </div>
+        </div>
+        <div class="skill-cat rv d3">
+          <div class="cat-head">
+            <div class="cat-icon">🛠️</div>
+            <div class="cat-name">TOOLS &amp; DEVOPS</div>
+          </div>
+          <div class="tag-wrap">
+            <span class="tag primary">Git</span>
+            <span class="tag primary">GitHub</span>
+            <span class="tag primary">VS Code</span>
+            <span class="tag primary">IntelliJ</span>
+            <span class="tag primary">Postman</span>
+            <span class="tag">Vite</span>
+            <!-- <span class="tag">Docker</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Figma</span> -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects">
+    <div class="wrap sec-pad">
+      <div class="sec-head rv"><span class="sec-num">02 //</span>
+        <h2 class="sec-title">PROJECTS</h2>
+        <div class="sec-rule"></div>
+      </div>
+      <div class="proj-wrap">
+        <div class="proj-list" id="proj-list">
+
+          <!-- PROJECT 01 - visible -->
+          <div class="pcard rv">
+            <div class="proj-img">
+              <!-- <div class="proj-img-placeholder">
+                <div class="ico">🛒</div><span>E-Commerce Platform</span>
+              </div> -->
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/salonacademy.png" alt="E-Commerce Platform">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">Freelance</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_01</div>
+              <div class="proj-name">E-Commerce Platform</div>
+              <p class="proj-desc">Full-stack e-commerce solution with real-time inventory management, secure payment
+                gateway, and dynamic admin dashboard. Handles 10k+ concurrent users with sub-200ms response times.</p>
+              <div class="proj-tags">
+                <span class="ptag">Bootstrap</span>
+                <span class="ptag">PHP CodeIgniter</span>
+                <span class="ptag">MySQL</span>
+                <span class="ptag">REST API</span>
+                <span class="ptag">razorpay</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://salonacademy.in/" target="_blank" class="plink"><svg viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <!-- <a href="#" class="plink">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a> -->
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 02 - visible -->
+          <div class="pcard flip rv d1">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/food-web.png" alt="Food Ordering Website">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">FRONTEND</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_02</div>
+              <div class="proj-name">Food Ordering Website</div>
+              <p class="proj-desc">Responsive food ordering interface with menu browsing, cart management, and modern UI
+                built with React and Bootstrap.</p>
+              <div class="proj-tags">
+                <span class="ptag">ReactJS</span>
+                <span class="ptag">Bootstrap</span>
+                <span class="ptag">JavaScript</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/food-web/" target="_blank" class="plink"><svg viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/raj-koshta/food-web.git" class="plink" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 03 - visible -->
+          <div class="pcard rv d2">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/heavens-vault.png" alt="Heaven Vault">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">FRONTEND</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_03</div>
+              <div class="proj-name">Heaven Vault</div>
+              <p class="proj-desc">Interactive themed website showcasing a fantasy story universe with immersive UI
+                design and smooth navigation experience.</p>
+              <div class="proj-tags">
+                <span class="ptag">HTML</span>
+                <span class="ptag">CSS</span>
+                <span class="ptag">JavaScript</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/Heaven-s-Vault/Vinton_ellis.html" target="_blank"
+                  class="plink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/raj-koshta/Heaven-s-Vault.git" class="plink" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 04 - visible -->
+          <div class="pcard flip rv d3">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/country-web.png" alt="Country Website">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">REACT</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_04</div>
+              <div class="proj-name">Country Explorer Website</div>
+              <p class="proj-desc">React-based application that displays global country data using REST APIs with
+                search, filtering, and detailed country information.</p>
+              <div class="proj-tags">
+                <span class="ptag">ReactJS</span>
+                <span class="ptag">REST API</span>
+                <span class="ptag">CSS</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/react-country-web" target="_blank" class="plink"><svg
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/raj-koshta/react-country-web.git" class="plink" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 05 - visible -->
+          <div class="pcard rv">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/restaurant-web.png" alt="Restaurant Website">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">BOOTSTRAP</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_05</div>
+              <div class="proj-name">Restaurant Website</div>
+              <p class="proj-desc">Modern restaurant landing page with menu showcase, reservation sections, and
+                responsive UI built with Bootstrap 5.</p>
+              <div class="proj-tags">
+                <span class="ptag">Bootstrap 5</span>
+                <span class="ptag">HTML</span>
+                <span class="ptag">CSS</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/restaurant-website-bootstrap-5/" target="_blank"
+                  class="plink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/raj-koshta/restaurant-website-bootstrap-5.git" class="plink"
+                  target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 06 - visible -->
+          <div class="pcard flip rv d1">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/spotify_clone.png" alt="Spotify Clone">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">CLONE</div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_06</div>
+              <div class="proj-name">Spotify Clone</div>
+              <p class="proj-desc">Music streaming UI inspired by Spotify featuring playlist browsing, audio controls,
+                and responsive design.</p>
+              <div class="proj-tags">
+                <span class="ptag">ReactJs</span>
+                <span class="ptag">JavaScript</span>
+                <span class="ptag">HTML</span>
+                <span class="ptag">CSS</span>
+              </div>
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/Spotify-clone/" target="_blank" class="plink"><svg
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/raj-koshta/Spotify-clone.git" class="plink" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECTS 07-17: hidden by default -->
+          <!-- PROJECT 07 -->
+          <div class="pcard hidden-proj">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/gemini.png" alt="Gemini Clone">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">AI UI</div>
+            </div>
+
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_07</div>
+              <div class="proj-name">Gemini AI Clone</div>
+
+              <p class="proj-desc">
+                AI chat interface inspired by Google Gemini with modern prompt UI and conversation design.
+              </p>
+
+              <div class="proj-tags">
+                <span class="ptag">JavaScript</span>
+                <span class="ptag">HTML</span>
+                <span class="ptag">CSS</span>
+              </div>
+
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/gemini_clone/" target="_blank" class="plink"><svg
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/raj-koshta/gemini_clone.git" class="plink" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 08 -->
+          <div class="pcard flip hidden-proj">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/infinite-scroll.png">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">REACT</div>
+            </div>
+
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_08</div>
+              <div class="proj-name">Infinite Scrolling Using TanStack</div>
+
+              <p class="proj-desc">
+                Demonstrates dynamic infinite data loading using TanStack Query with smooth scrolling performance.
+              </p>
+
+              <div class="proj-tags">
+                <span class="ptag">ReactJS</span>
+                <span class="ptag">TanStack</span>
+                <span class="ptag">API</span>
+              </div>
+
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/infinite-scrolling-with-tanstack" target="_blank"
+                  class="plink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/raj-koshta/infinite-scrolling-with-tanstack.git" class="plink"
+                  target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 09 -->
+          <div class="pcard hidden-proj">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/todo-redux.png">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">REACT</div>
+            </div>
+
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_09</div>
+              <div class="proj-name">React Redux Todo App</div>
+
+              <p class="proj-desc">
+                Task management application demonstrating global state management using Redux.
+              </p>
+
+              <div class="proj-tags">
+                <span class="ptag">ReactJS</span>
+                <span class="ptag">Redux</span>
+                <span class="ptag">JavaScript</span>
+              </div>
+
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/react-redux/" target="_blank" class="plink"><svg
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/raj-koshta/react-redux.git" class="plink" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 10 -->
+          <div class="pcard flip hidden-proj">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/poc.png">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">API</div>
+            </div>
+
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_10</div>
+              <div class="proj-name">Pokemon Explorer</div>
+
+              <p class="proj-desc">
+                Pokemon information explorer using public API with search and dynamic card layouts.
+              </p>
+
+              <div class="proj-tags">
+                <span class="ptag">JavaScript</span>
+                <span class="ptag">ReactJs</span>
+                <span class="ptag">API</span>
+                <span class="ptag">CSS</span>
+              </div>
+
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/pokemon-webpage/" target="_blank" class="plink"><svg
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/raj-koshta/pokemon-webpage.git" class="plink" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 11 -->
+          <div class="pcard hidden-proj">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/movie-web.png">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">API</div>
+            </div>
+
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_11</div>
+              <div class="proj-name">Movie Explorer Website</div>
+
+              <p class="proj-desc">
+                Movie browsing platform displaying trending films using API integration and responsive design.
+              </p>
+
+              <div class="proj-tags">
+                <span class="ptag">JavaScript</span>
+                <span class="ptag">ReactJs</span>
+                <span class="ptag">API</span>
+                <span class="ptag">Bootstrap</span>
+              </div>
+
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/movie-website/" target="_blank" class="plink"><svg
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/raj-koshta/movie-website.git" class="plink" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 12 -->
+          <div class="pcard flip hidden-proj">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/SAMS.png">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">JAVA</div>
+            </div>
+
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_14</div>
+              <div class="proj-name">Students Attendance Management System</div>
+
+              <p class="proj-desc">
+                Java based system for managing student attendance records with admin controls.
+              </p>
+
+              <div class="proj-tags">
+                <span class="ptag">Java</span>
+                <span class="ptag">JSP</span>
+                <span class="ptag">MySQL</span>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- PROJECT 13 -->
+          <div class="pcard hidden-proj">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/TDFs.png">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">JAVA</div>
+            </div>
+
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_15</div>
+              <div class="proj-name">Technical Discussion Forum</div>
+
+              <p class="proj-desc">
+                Community platform where developers can ask questions, share solutions and collaborate.
+              </p>
+
+              <div class="proj-tags">
+                <span class="ptag">Java EE</span>
+                <span class="ptag">Servlet</span>
+                <span class="ptag">MySQL</span>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- PROJECT 14 -->
+          <div class="pcard flip hidden-proj">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/calculator.png">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">JS</div>
+            </div>
+
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_12</div>
+              <div class="proj-name">Web Calculator</div>
+
+              <p class="proj-desc">
+                Simple interactive calculator performing real-time arithmetic operations using JavaScript.
+              </p>
+
+              <div class="proj-tags">
+                <span class="ptag">JavaScript</span>
+                <span class="ptag">HTML</span>
+                <span class="ptag">CSS</span>
+              </div>
+
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/Calculator/" target="_blank" class="plink"><svg
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                  </svg>
+                  Live Demo
+                </a>
+                <a href="https://github.com/raj-koshta/Calculator.git" class="plink" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 15 -->
+          <div class="pcard hidden-proj">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/temprature-converter.png">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">JS</div>
+            </div>
+
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_13</div>
+              <div class="proj-name">Temperature Converter</div>
+
+              <p class="proj-desc">
+                Interactive converter tool converting Celsius, Fahrenheit and Kelvin instantly.
+              </p>
+
+              <div class="proj-tags">
+                <span class="ptag">JavaScript</span>
+                <span class="ptag">HTML</span>
+                <span class="ptag">CSS</span>
+              </div>
+
+              <div class="proj-links">
+                <a href="https://raj-koshta.github.io/Temperature-Converter/" target="_blank" class="plink">Live
+                  Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 16 -->
+          <div class="pcard flip hidden-proj">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/ebs.png">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">JAVA</div>
+            </div>
+
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_16</div>
+              <div class="proj-name">Electricity Billing System</div>
+
+              <p class="proj-desc">
+                Desktop application that calculates electricity usage and generates billing records.
+              </p>
+
+              <div class="proj-tags">
+                <span class="ptag">Java</span>
+                <span class="ptag">Swing</span>
+                <span class="ptag">MySQL</span>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- PROJECT 17 -->
+          <div class="pcard hidden-proj">
+            <div class="proj-img">
+              <div class="proj-img-placeholder">
+                <img src="assets/img/projects/atm.png">
+              </div>
+              <div class="proj-overlay"></div>
+              <div class="proj-badge">JAVA</div>
+            </div>
+
+            <div class="proj-body">
+              <div class="proj-idx">PROJECT_17</div>
+              <div class="proj-name">ATM Simulation</div>
+
+              <p class="proj-desc">
+                Bank ATM simulator allowing deposits, withdrawals, balance checking and mini statement.
+              </p>
+
+              <div class="proj-tags">
+                <span class="ptag">Java</span>
+                <span class="ptag">Swing</span>
+                <span class="ptag">OOP</span>
+              </div>
+
+            </div>
+          </div>
+
+        </div><!-- /proj-list -->
+        <div class="proj-mask" id="proj-mask"></div>
+      </div><!-- /proj-wrap -->
+
+      <div class="proj-footer">
+        <div class="proj-count">SHOWING <span id="shown-count">6</span> OF <span>17</span> PROJECTS</div>
+        <button class="load-more-btn" id="load-more-btn" onclick="loadMore()">
+          <span id="lm-text">LOAD MORE PROJECTS</span>
+          <span class="lm-icon">↓</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience">
+    <div class="wrap sec-pad">
+      <div class="sec-head rv"><span class="sec-num">03 //</span>
+        <h2 class="sec-title">EXPERIENCE</h2>
+        <div class="sec-rule"></div>
+      </div>
+      <div class="timeline">
+        <div class="tl-item rv">
+          <div class="tl-dot current"></div>
+          <div class="tl-meta">
+            <span class="tl-period">May 2025 — PRESENT</span>
+            <span class="tl-badge">CURRENT</span>
+          </div>
+          <div class="tl-role">Frontend Developer</div>
+          <div class="tl-company">MC Spoorthi IT Solution Pvt Ltd · Full-time · Remote</div>
+          <p class="tl-desc">
+            Developed dynamic front-end pages using PHP (CodeIgniter), HTML, CSS, Bootstrap & JavaScript. Integrated
+            frontend with backend logic and optimized performance to deliver user-friendly applications.
+          </p>
+          <div class="tl-tags">
+            <span class="tl-tag">PHP CodeIgniter</span>
+            <span class="tl-tag">jQuery</span>
+            <span class="tl-tag">Bootstrap</span>
+            <span class="tl-tag">Performance</span>
+          </div>
+        </div>
+        <div class="tl-item rv d1">
+          <div class="tl-dot"></div>
+          <div class="tl-meta"><span class="tl-period">Sep 2024 — May 2025</span></div>
+          <div class="tl-role">Support Analyst</div>
+          <div class="tl-company">Concentrix · Full-time · Gurugram</div>
+          <p class="tl-desc">
+            Maintained 95% customer satisfaction through live chat support, resolved complex issues, and consistently
+            met SLA response targets.
+          </p>
+          <div class="tl-tags">
+            <span class="tl-tag">Problem-solving</span>
+            <span class="tl-tag">teamwork</span>
+            <span class="tl-tag">Analytical Skill</span>
+            <span class="tl-tag">Leadership</span>
+          </div>
+        </div>
+        <div class="tl-item rv d2">
+          <div class="tl-dot"></div>
+          <div class="tl-meta"><span class="tl-period">Jul 2024 — Sep 2024</span></div>
+          <div class="tl-role">Java Full-stack Developer (Intern)</div>
+          <div class="tl-company">JSpiders · Contract · Wakad, Pune</div>
+          <p class="tl-desc">
+            Started as an intern building Java EE enterprise modules. Worked
+            with JSP, Servlets, and Oracle DB in Agile sprints.
+          </p>
+          <div class="tl-tags"><span class="tl-tag">Core Java</span><span class="tl-tag">JSP/Servlets</span><span
+              class="tl-tag">Oracle DB</span><span class="tl-tag">Agile</span></div>
+        </div>
+        <div class="tl-item rv d3">
+          <div class="tl-dot"></div>
+          <div class="tl-meta"><span class="tl-period">Jan 2024 — Apr 2024</span></div>
+          <div class="tl-role">Java Developer (Intern)</div>
+          <div class="tl-company">ISRDC · Contract · Jabalpur</div>
+          <p class="tl-desc">
+            Developed web applications using HTML, CSS, JavaScript & J2EE and integrated new user-focused features.
+            Enhanced coding and problem-solving skills while working with Agile and Scrum methodologies.
+          </p>
+          <div class="tl-tags">
+            <span class="tl-tag">Java EE</span>
+            <span class="tl-tag">JSP/Servlets</span>
+            <span class="tl-tag">MySQL</span>
+            <span class="tl-tag">Agile</span>
+          </div>
+        </div>
+        <!-- <div class="tl-item rv d3">
+          <div class="tl-dot"></div>
+          <div class="tl-meta"><span class="tl-period">2019 — 2020</span></div>
+          <div class="tl-role">Freelance Web Developer</div>
+          <div class="tl-company">Self-Employed · Remote</div>
+          <p class="tl-desc">Delivered 15+ web projects — e-commerce, portfolio sites, and custom CMS builds for small
+            businesses across India.</p>
+          <div class="tl-tags"><span class="tl-tag">HTML/CSS</span><span class="tl-tag">JavaScript</span><span
+              class="tl-tag">PHP</span><span class="tl-tag">WordPress</span></div>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education">
+    <div class="wrap sec-pad">
+      <div class="sec-head rv"><span class="sec-num">04 //</span>
+        <h2 class="sec-title">EDUCATION</h2>
+        <div class="sec-rule"></div>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card rv">
+          <div class="edu-year">2022 — 2024</div>
+          <div class="edu-degree">MCA — Computer Application</div>
+          <div class="edu-inst">RGPV · Madhya Pradesh, India</div>
+          <p class="edu-detail">
+            Specialized in Software Engineering, Data Structures &amp; Web Technologies. Final
+            project: Technical Discussion Forum in Java EE. <br /> CGPA: 8.4/10
+          </p>
+        </div>
+        <div class="edu-card rv d1">
+          <div class="edu-year">2019 — 2022</div>
+          <div class="edu-degree">B.sc — Computer Science</div>
+          <div class="edu-inst">RDVV · Madhya Pradesh, India</div>
+          <p class="edu-detail">
+            Developed strong problem-solving and analytical skills through academic
+            projects and practical coursework.
+          </p>
+        </div>
+        <!-- <div class="edu-card rv d2">
+          <div class="edu-year">2021</div>
+          <div class="edu-degree">Full Stack Web Development</div>
+          <div class="edu-inst">Bootcamp · Online · 6-month program</div>
+          <p class="edu-detail">Modern JavaScript, Node.js, databases, and deployment pipelines. Top performer in a
+            cohort of 120 developers.</p>
+        </div>
+        <div class="edu-card rv d3">
+          <div class="edu-year">2020</div>
+          <div class="edu-degree">Java Enterprise Edition — OCP</div>
+          <div class="edu-inst">Oracle Certified Professional</div>
+          <p class="edu-detail">Enterprise patterns, EJB, JPA, transaction management, and distributed systems
+            architecture at professional certification level.</p> -->
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATIONS ===================== -->
+  <!-- Replace with: <img src="your-php-cert.jpg" alt="PHP Certificate"> -->
+  <!-- <section id="certifications">
+    <div class="wrap sec-pad">
+      <div class="sec-head rv"><span class="sec-num">05 //</span>
+        <h2 class="sec-title">CERTIFICATIONS</h2>
+        <div class="sec-rule"></div>
+      </div>
+      <div class="cert-grid">
+
+        <div class="cert-card rv" onclick="openLightbox(this)">
+          <div class="cert-thumb">
+
+            <div class="cert-placeholder">
+              <div class="cico">🏅</div><span>ORACLE_CERT.jpg</span>
+            </div>
+            <div class="cert-overlay"></div>
+            <div class="cert-view">VIEW CERT</div>
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">ORACLE CORPORATION</div>
+            <div class="cert-name">Oracle Certified Professional — Java SE</div>
+            <div class="cert-date">Issued: March 2020 · No Expiry</div>
+            <a href="#" class="cert-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+              </svg>Verify Online</a>
+          </div>
+        </div>
+
+        <div class="cert-card rv d1" onclick="openLightbox(this)">
+          <div class="cert-thumb">
+
+            <div class="cert-placeholder">
+              <div class="cico">⚛️</div><span>REACT_CERT.jpg</span>
+            </div>
+            <div class="cert-overlay"></div>
+            <div class="cert-view">VIEW CERT</div>
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">UDEMY</div>
+            <div class="cert-name">React — The Complete Guide (Hooks, Router, Redux)</div>
+            <div class="cert-date">Issued: June 2023 · Credential ID: UC-XXXX</div>
+            <a href="#" class="cert-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+              </svg>Verify Online</a>
+          </div>
+        </div>
+
+        <div class="cert-card rv d2" onclick="openLightbox(this)">
+          <div class="cert-thumb">
+
+            <div class="cert-placeholder">
+              <div class="cico">🐘</div><span>PHP_CERT.jpg</span>
+            </div>
+            <div class="cert-overlay"></div>
+            <div class="cert-view">VIEW CERT</div>
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">COURSERA / META</div>
+            <div class="cert-name">Back-End Development with PHP &amp; Databases</div>
+            <div class="cert-date">Issued: January 2022 · Credential ID: META-XXXX</div>
+            <a href="#" class="cert-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+              </svg>Verify Online</a>
+          </div>
+        </div>
+
+        <div class="cert-card rv d3" onclick="openLightbox(this)">
+          <div class="cert-thumb">
+
+            <div class="cert-placeholder">
+              <div class="cico">🌐</div><span>FULLSTACK_CERT.jpg</span>
+            </div>
+            <div class="cert-overlay"></div>
+            <div class="cert-view">VIEW CERT</div>
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">BOOTCAMP / INSTITUTE</div>
+            <div class="cert-name">Full Stack Web Development Bootcamp</div>
+            <div class="cert-date">Issued: September 2021 · 6-Month Program</div>
+            <a href="#" class="cert-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+              </svg>Verify Online</a>
+          </div>
+        </div>
+
+        <div class="cert-card rv d2" onclick="openLightbox(this)">
+          <div class="cert-thumb">
+
+            <div class="cert-placeholder">
+              <div class="cico">🐙</div><span>GIT_CERT.jpg</span>
+            </div>
+            <div class="cert-overlay"></div>
+            <div class="cert-view">VIEW CERT</div>
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">GITHUB / LINKEDIN LEARNING</div>
+            <div class="cert-name">Git &amp; GitHub for Developers</div>
+            <div class="cert-date">Issued: August 2020 · Credential ID: LI-XXXX</div>
+            <a href="#" class="cert-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+              </svg>Verify Online</a>
+          </div>
+        </div>
+
+        <div class="cert-card rv d3" onclick="openLightbox(this)">
+          <div class="cert-thumb">
+
+            <div class="cert-placeholder">
+              <div class="cico">🎨</div><span>UIUX_CERT.jpg</span>
+            </div>
+            <div class="cert-overlay"></div>
+            <div class="cert-view">VIEW CERT</div>
+          </div>
+          <div class="cert-body">
+            <div class="cert-issuer">GOOGLE / COURSERA</div>
+            <div class="cert-name">Google UX Design Professional Certificate</div>
+            <div class="cert-date">Issued: November 2022 · 7-Course Series</div>
+            <a href="#" class="cert-link" onclick="event.stopPropagation()"><svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+              </svg>Verify Online</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section> -->
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact">
+    <div class="wrap sec-pad">
+      <div class="sec-head rv"><span class="sec-num">05 //</span>
+        <h2 class="sec-title">CONTACT</h2>
+        <div class="sec-rule"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="rv">
+          <h3 class="contact-heading">LET'S<br>BUILD<br><em>SOMETHING.</em></h3>
+          <p class="contact-sub">Open to freelance projects, full-time roles, or just a great technical conversation. If
+            you have an interesting problem — I have the code to solve it.</p>
+        </div>
+        <div class="contact-form rv d1">
+          <div class="contact-links">
+            <a href="mailto:rajkoshta.rk1@gmail.com?subject=Project%20Inquiry%20from%20Portfolio&body=Hi%20Raj%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+              class="clink">
+              <div class="clink-icon">✉</div>
+              Email Me
+            </a>
+            <a href="https://wa.me/919691700898?text=Hi%20Raj%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+              target="_blank" class="clink">
+              <div class="clink-icon" style="font-family:var(--mono);font-size:.65rem">WA</div>
+              Chat on WhatsApp
+            </a>
+            <a href="https://www.linkedin.com/in/raj-koshta-808a62246/" target="_blank" class="clink">
+              <div class="clink-icon" style="font-family:var(--mono);font-size:.65rem;font-weight:700">in</div>
+              linkedin.com/in/rajkoshta
+            </a>
+            <a href="https://github.com/raj-koshta" target="_blank" class="clink">
+              <div class="clink-icon">⌥</div>github.com/rajkoshta
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-copy">© 2024 <span>RAJ KOSHTA</span>. All rights reserved.</div>
+    <div class="footer-right">DESIGNED &amp; BUILT BY RAJ_KOSHTA · JABALPUR, MP</div>
+  </footer>
+
+  <!-- ===================== SCRIPTS ===================== -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
