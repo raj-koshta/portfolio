@@ -62,7 +62,7 @@
 
 /* ── TYPED ROLE ───────────────────────────────────── */
 (function () {
-    var roles = ['Full Stack Developer','Frontend Developer', 'Web Developer', 'React.js Developer', 'PHP / CodeIgniter Dev', 'Java EE Developer', 'UI/UX Developer', 'Technical Support Engineer'];
+    var roles = ['Junior Full Stack Developer', 'Full Stack Developer', 'Web Developer', 'React.js Developer', 'PHP / CodeIgniter Dev', 'Java EE Developer', 'UI/UX Developer', 'Technical Support Engineer'];
     var ri = 0, ci = 0, del = false;
     var el = document.getElementById('typed-role');
     function type() {
@@ -154,14 +154,14 @@ function loadMore() {
         });
 
         // update counter
-        document.getElementById('shown-count').textContent = '17';
+        document.getElementById('shown-count').textContent = '12';
 
         // fade out mask
         if (mask) { mask.style.opacity = '0'; setTimeout(function () { if (mask.parentNode) mask.parentNode.removeChild(mask); }, 400); }
 
         // update button
         setTimeout(function () {
-            txt.textContent = 'ALL 17 PROJECTS SHOWN';
+            txt.textContent = 'ALL 12 PROJECTS SHOWN';
             btn.querySelector('.lm-icon').textContent = '✓';
             btn.style.opacity = '1';
             btn.classList.add('done');
